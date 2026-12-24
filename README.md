@@ -5,7 +5,7 @@
 - All 170 values in the first two columns of Supplementary Table S2 ("Mass of TOCNB", 85 beads, SI pages 3–5) are reproduced exactly at their printed two decimals.
 - Recipe: NumPy `np.random.seed(3)` (column 1) and `np.random.seed(5)` (column 2), 85 standard normal draws each, rescaled to have exactly the mean and population SD printed under the table (52.71 ± 2.32 and 2.19 ± 0.12), then rounded to 2 decimals.
 - The paper presents the 85 values as weighed beads: "Eighty-five wet beads were weighed and photographed" (Materials characterization). The Results quote the two columns' summaries as "the average dry-bead weight was 52.71 ± 2.32 mg" and "a dry weight of 2.19 ± 0.12 mg". No sentence says the values were simulated.
-- The third column of Table S2 is not reproduced by any generator we tried. Its printed Average (28.26) and STD ("2,47") do not equal its own 85 values (mean 28.44, SD 2.37).
+- The third column of Table S2 is not reproduced by any generator we tried. Its printed Average (28.26) and STD ("2,47") do not equal its own 85 values (mean 28.44, population SD 2.35).
 
 ## Paper
 
